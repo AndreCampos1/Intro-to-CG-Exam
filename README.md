@@ -39,6 +39,7 @@ Link to Metal I got online for normals and diffuse: https://ambientcg.com/view?i
 
 Finally, I gave the last push, which is where I added reflections to the metal shader and made a simple outlined shader. The outline shader isn't an insane shader, mostly because I forgot how to actually make one in the shader graph, so I simply duplicated the bridge and gave it an inverse on its faces and a colour. That's all. We did learn about this in the second half of the class, so I guess it counts. I was trying to figure out how to make a toon shader, but I couldn't make the mainlightdata file that we did. So I just did this.
 <img width="605" height="303" alt="image" src="https://github.com/user-attachments/assets/119dacb5-803c-43c7-be81-efb3c1044e40" />
+I gave the tank a reflection since our class was taught about reflection in the first section of the course. Plus, the metallicness makes the tank even more realistic. Giving it this awesome look to the tank and armour of the main character.
 <img width="1280" height="655" alt="image" src="https://github.com/user-attachments/assets/f8c27252-c4c5-46f4-bc3d-aa5f7c012e19" />
 
 <img width="517" height="311" alt="image" src="https://github.com/user-attachments/assets/420f80a0-afdd-4390-ba1b-ca763098930a" />
