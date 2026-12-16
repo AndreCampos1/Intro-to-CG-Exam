@@ -33,3 +33,18 @@ I made the first shader that wasnt explained in the exam. This one represents th
 
 Link to Metal I got online for normals and diffuse: https://ambientcg.com/view?id=Metal055A
 
+
+Finally I gave the last push, which is where I added reflections to the metal shader and made a simple outlined shader. The outline shader isnt an insane shader mostly because I forgot how to actually make in the shader graph, so I simply duplicated the bridge and gave it a inverse on its faces and a color. Thats all. We did learn about this in the second half of the class, so I guess it counts. I was trying to figure out how to make a toon shader but I couldn't make the mainlightdata file that we did. So I just did this.
+<img width="605" height="303" alt="image" src="https://github.com/user-attachments/assets/119dacb5-803c-43c7-be81-efb3c1044e40" />
+<img width="1280" height="655" alt="image" src="https://github.com/user-attachments/assets/f8c27252-c4c5-46f4-bc3d-aa5f7c012e19" />
+
+<img width="517" height="311" alt="image" src="https://github.com/user-attachments/assets/420f80a0-afdd-4390-ba1b-ca763098930a" />
+
+<img width="547" height="216" alt="image" src="https://github.com/user-attachments/assets/d6cc05e9-0678-46a2-8b89-f68ec6782220" />
+<img width="1273" height="698" alt="image" src="https://github.com/user-attachments/assets/ff4f61c8-6de5-4f2f-9c82-efca404ce268" />
+for the bridge part I just stretched a noise with its tiling.
+<img width="1280" height="656" alt="image" src="https://github.com/user-attachments/assets/da717eea-4776-44e7-b918-385180540eba" />
+
+
+
+
