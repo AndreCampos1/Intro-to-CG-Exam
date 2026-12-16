@@ -20,3 +20,16 @@ Fided models a little bit and added a hologram shader. The hologram shader is me
 
 The hologram works by grabbing the y from the UV and then pushing it through a sin (making it move in and out), step (making it on and off instead of a gradient), and multiplying it by a color and controller for customization. Before feeding it into the texture, I split it just like the waterfall, one is multiplied by one color, while the other goes through a one minus and is multiplied with a different colour. Then both are added together in order to give it that customization.
 <img width="1280" height="653" alt="image" src="https://github.com/user-attachments/assets/5a65060a-58ec-4eb1-a782-9e9007901b6f" />
+
+
+Third Wave
+Added Tank armour and move bullets to look like the bosses bullets instead of the player since I missunderstood the information and thought the player shot bullets, but in reality he doesnt. I also changed some of the setting for the bullets so they have more frequency, and also glow when they are highlighted by the wave. I did this by just multiplying the white of the fresnel with a float that I called fresnel strength so I can give it so much brightness that it starts to glow, and it works. 
+<img width="1280" height="653" alt="image" src="https://github.com/user-attachments/assets/8ac1d1a3-0a29-48f5-bccf-8c16f188c455" />
+<img width="752" height="319" alt="image" src="https://github.com/user-attachments/assets/a9d8e4a1-5f2a-45ac-8142-78af4bb2ba26" />
+
+
+I made the first shader that wasnt explained in the exam. This one represents the first section of the class where we learned about tiling/offset with the ability of multiplying with tint and also giving the shader the normal and metallic by changing it from unlit, to lit shader.  I then gave each of them a texture that can be changed so that I use the texutre I crabbed online with its diffuse, displacement, and mettalic map. Just like we learned about in 
+<img width="1280" height="663" alt="image" src="https://github.com/user-attachments/assets/f72f0209-4c02-4551-84aa-53c4b9076e80" />
+
+Link to Metal I got online for normals and diffuse: https://ambientcg.com/view?id=Metal055A
+
